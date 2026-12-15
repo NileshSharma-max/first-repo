@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Frameset//EN"
+ "http://www.w3.org/TR/html4/frameset.dtd">
+<html>
+<head>
+    <title>My Framed Site</title>
+</head>
+<frameset rows="100,*" border="0">
+
+    <!-- Top header frame -->
+    <frame src="front.html" name="header" scrolling="no" noresize>
+
+    <!-- Lower section: split into sidebar + content -->
+    <frameset cols="200,*" border="0">
+
+        <!-- Left navigation frame -->
+        <frame src="nav.html" name="sidebar" noresize>
+
+        <!-- Main content frame -->
+        <frame src="home.html" name="content">
+
+    </frameset>
+
+    <!-- Fallback for browsers without frame support -->
+    <noframes>
+        <body>
+            <p>Your browser does not support frames.</p>
+            <p><a href="home.html">Click here to view the main page.</a></p>
+        </body>
+    </noframes>
+
+</frameset>
+</html>

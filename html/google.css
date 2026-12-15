@@ -1,0 +1,28 @@
+body{
+    background-image: url(chrome.jpg);
+    background-size: cover;
+    
+}
+header{
+    text-align: right;
+}
+div{
+    width: 600px;
+    height: 60px;
+    margin-top: 150px;
+    margin-left: 400px;
+    background-color: white;
+    border-radius: 50px;
+}
+input{
+    
+    width: 500px;
+    height: 60px;
+    border-radius: 50px;
+    border-color: white;
+    
+}
+input{
+    width: 100px;
+    height: 40px;
+}

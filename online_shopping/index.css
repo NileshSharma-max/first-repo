@@ -1,0 +1,165 @@
+*{
+    margin: 0 5px;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: rgb(255, 255, 255);
+}
+/*1 navigation bar*/
+.navbar{
+   display: flex;
+   justify-content: space-between;
+   background: rgb(255, 255, 255);
+
+}
+.navbar h2{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:rgb(28, 108, 126);
+    font-size: 60px;
+    height:50px;
+    width: 500px;
+    text-align: center;
+    margin-top: 20px;
+    margin-left: 50px;
+}
+.nav-links{
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    cursor: pointer;
+    align-items: center;
+    padding: 30px;
+    
+}
+.nav-links input{
+    height: 50px;
+    width: 500px;
+    border:1px solid rgb(0, 115, 141);
+    border-radius: 10px;
+    margin-right: 20px;
+}
+/* 2. slot list*/
+.slot-list-container{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.product-card{
+    width: 80px;
+    border:none;
+    border-radius: 10px;
+}
+.product-card h4{
+    margin-left: 10px;
+    text-align: center;
+    font-family:sans-serif;
+    font-weight: 100;
+}
+/* 3. offer-image-container */
+
+.offer-image-container{
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    background: rgb(255, 255, 255);
+    object-fit:contain;
+    border: 1px solid gainsboro;
+    border-radius: 10px;
+    padding: 5px;
+    margin: 5px;
+}
+
+.buttom{
+    background: white;
+    border: 1px solid gainsboro;
+    border-radius: 10px;
+    margin-top: 5px;
+    width: 100%;
+    
+}
+.buttom-img{
+    margin-left: 300px;
+}
+
+.product-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-between;
+    height: 700px;
+    width: 100%;
+    background: rgb(255, 255, 255);
+    margin: 5px;
+}
+.product{
+    background: rgb(255, 255, 255);
+    border: 1px solid gainsboro;
+    border-radius: 10px;
+    padding: 10px;
+    width: 18%;
+    height: 350px;
+    margin: 20px 0px;
+}
+.product p{
+    font-size: 17px;
+    color: rgb(68, 68, 68);
+    margin: 5px;
+    
+}
+.product p b{
+    color: black;
+}
+.product h5{
+    margin-left: 10px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+.offer-slot{
+    background-image: url(https://i.pinimg.com/1200x/76/66/9c/76669c50210829f25280803627938450.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 10px;
+    width: 100%;
+    height: 280px;
+    
+}
+.item-box{
+    width: 99%;
+    height: 200px;
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
+.item-offer{
+    background: rgb(255, 255, 255);
+    border: 1px solid gainsboro;
+    border-radius: 10px;
+    padding: 10px;
+    width: 15%;
+    height: 220px;
+}
+.item-offer h3{
+    text-align: center;
+    padding: 5px;
+}
+.offer-slot h1{
+    text-align: center;
+    color: white;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    
+}
+.footer-container{
+    width: 100%;
+    height: 300px;
+    background-color: rgb(226, 245, 255);
+    margin-top: 460px;
+    padding: 1px;
+}
+.left-cont h1{
+    color: rgb(0, 35, 49);
+    font-size: 60px;
+    margin: 20px;
+}

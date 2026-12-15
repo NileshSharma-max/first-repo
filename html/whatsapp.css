@@ -1,0 +1,99 @@
+body{
+    background-color: darkgray;
+}
+
+.border{
+    border: 2px solid;
+    width:350px;
+    height:600px;
+    background-color: rgb(255, 255, 255);
+    margin-left: 50px;
+    margin-top: 20px;
+    border-radius: 20px 20px 20px 20px;
+    border-bottom-width:30px ;
+}
+.abc{
+    margin-top: 2px;
+    margin-right: 2px;
+    height: 595px;
+    overflow:auto;
+    border-radius: 20px 20px 20px 20px;
+
+}
+.top{
+    background: #ffffff;
+    color: rgb(0, 0, 0);
+    display:flex;
+    
+    border-radius: 20px;
+}
+.fc{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 70px;
+    margin-top: 2px;
+    display: flex;
+    
+
+}
+
+
+.fc h2{
+    margin-top: 15px;
+    margin-left: 10px;
+    font-weight:10;
+    font-family:'Courier New', Courier, monospace;
+}
+
+.sc{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 70px;
+    display: flex;
+}
+.sc h2{
+   margin-top: 15px;
+   margin-left: 10px;
+   font-family: 'Courier New', Courier, monospace;
+   font-weight: 10; 
+}
+
+.tc{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 70px;
+    display: flex;
+}
+.tc h2{
+   margin-top: 15px;
+   margin-left: 10px;
+   font-family: 'Courier New', Courier, monospace;
+   font-weight: 10;     
+}
+.frc{
+    background-color: #ffffff;
+    width: 100%;
+    height: 70px;
+    display: flex;
+}
+.frc h2{
+    margin-top: 15px;
+    margin-left: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 10;
+}
+
+.ftc{
+    background-color: #ffffff;
+    width: 100%;
+    height: 70px;
+    display: flex;
+}  
+.ftc h2{
+    margin-top: 15px;
+    margin-left: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 10;
+} 
+
+
